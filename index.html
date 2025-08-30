@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillSphere - Online Courses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header with Navigation -->
+  <header>
+    <nav>
+      <h2 class="logo">SkillSphere</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#todo">To-Do</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Grow Your Career with Expert-Led Courses 🎓</h1>
+      <p>Practical skills, modern tools, and flexible learning — all in one place.</p>
+      <button class="cta-btn">Get Started</button>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="courses">
+    <h2>💡 Popular Courses</h2>
+    <div class="course-list">
+
+      <div class="course-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="Web Dev">
+        <h3>Web Development</h3>
+        <p>Build stunning websites with HTML, CSS & JavaScript.</p>
+        <button class="enroll-btn">Enroll - ₹1500</button>
+      </div>
+
+      <div class="course-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JS">
+        <h3>JavaScript Essentials</h3>
+        <p>Master the basics of JS and interactive web apps.</p>
+        <button class="enroll-btn">Enroll - ₹1500</button>
+      </div>
+
+      <div class="course-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919852.png" alt="Python">
+        <h3>Python Programming</h3>
+        <p>Powerful, beginner-friendly language for all fields.</p>
+        <button class="enroll-btn">Enroll - ₹3000</button>
+      </div>
+
+      <div class="course-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968282.png" alt="Java">
+        <h3>Java</h3>
+        <p>Learn object-oriented programming with Java.</p>
+        <button class="enroll-btn">Enroll - ₹3500</button>
+      </div>
+
+      <div class="course-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png" alt="DevOps">
+        <h3>DevOps</h3>
+        <p>Streamline workflows and boost collaboration.</p>
+        <button class="enroll-btn">Enroll - ₹4000</button>
+      </div>
+
+      <div class="course-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" alt="C#">
+        <h3>C# Development</h3>
+        <p>Create desktop apps & games with C#.</p>
+        <button class="enroll-btn">Enroll - ₹2500</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>📩 Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+      <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- To-Do Section -->
+  <section id="todo" class="todo">
+    <h2>📝 To-Do List</h2>
+    <div class="todo-box">
+      <input type="text" id="task-input" placeholder="Add a new task">
+      <button id="add-task">Add Task</button>
+    </div>
+    <ul id="task-list"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

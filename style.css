@@ -1,0 +1,226 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  color: #222;              /* changed from white */
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  color: #ff4081;           /* pink hover */
+}
+
+/* Hero */
+.hero {
+  background: url('https://img.freepik.com/free-vector/online-learning-concept-illustration_114360-5322.jpg') center/cover no-repeat;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+.cta-btn {
+  background: #00c6ff;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.cta-btn:hover {
+  background: #0072ff;
+}
+
+/* Courses */
+.courses {
+  padding: 60px 20px;
+  text-align: center;
+  background: #fdfbfb;
+}
+.courses h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #444;
+}
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.course-item {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.course-item:hover {
+  transform: translateY(-8px);
+}
+.course-item img {
+  width: 80px;
+  margin-bottom: 15px;
+}
+.enroll-btn {
+  background: linear-gradient(90deg, #a18cd1, #fbc2eb);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.enroll-btn:hover {
+  background: linear-gradient(90deg, #ff9a9e, #fecfef);
+}
+
+/* Contact */
+.contact {
+  padding: 60px 20px;
+  background: #e8f0fe;
+  text-align: center;
+}
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+.contact input, .contact textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.contact button {
+  background: #00c6ff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact button:hover {
+  background: #0072ff;
+}
+
+/* To-Do */
+.todo {
+  padding: 60px 20px;
+  background: linear-gradient(120deg, #d4fc79, #96e6a1);
+  text-align: center;
+}
+.todo-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.todo input {
+  padding: 12px;
+  width: 60%;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+.todo button {
+  background: #ff9a9e;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.todo button:hover {
+  background: #ff6f91;
+}
+li {
+  background: white;
+  padding: 10px 15px;
+  margin: 8px auto;
+  width: 60%;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+li button {
+  background: #ff5252;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+li button:hover {
+  background: #e53935;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+  nav ul { display: none; }
+  .hero h1 { font-size: 2rem; }
+  .course-list { flex-direction: column; align-items: center; }
+  li { width: 90%; }
+}
